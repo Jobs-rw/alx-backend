@@ -15,6 +15,8 @@ from flask_babel import Babel
 from flask_babel import format_datetime
 
 
+import utils.transport
+import utils.session
 class Config(object):
     """
     Application configuration class
